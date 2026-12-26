@@ -1,0 +1,378 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap");
+
+:root {
+  color-scheme: light;
+  font-family: "DM Sans", sans-serif;
+  color: #1b2540;
+  background: #f3f6fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(circle at 85% 5%, rgba(194, 220, 255, 0.42), transparent 28rem),
+    #f3f6fb;
+}
+
+button {
+  font: inherit;
+}
+
+.lesson {
+  width: min(100% - 40px, 1040px);
+  margin: 0 auto;
+  padding: 64px 0 28px;
+}
+
+.page-header {
+  max-width: 680px;
+  margin: 0 auto 34px;
+  text-align: center;
+}
+
+.eyebrow,
+.step-label {
+  margin: 0;
+  color: #5874ce;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+
+h1,
+h2 {
+  font-family: "Manrope", sans-serif;
+}
+
+h1 {
+  margin: 12px 0 10px;
+  font-size: clamp(32px, 5vw, 46px);
+  letter-spacing: -0.055em;
+  line-height: 1.12;
+}
+
+.intro {
+  margin-bottom: 0;
+  color: #69758e;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+code {
+  padding: 2px 6px;
+  border: 1px solid #e2e8f4;
+  border-radius: 5px;
+  background: #f6f8fc;
+  color: #425fba;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 0.9em;
+}
+
+.task-card,
+.box-model {
+  border: 1px solid #e6eaf2;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 18px 50px rgba(35, 54, 96, 0.07);
+}
+
+.task-card {
+  display: block;
+  padding: 38px;
+}
+
+.box-model h2 {
+  margin: 10px 0 12px;
+  font-size: 24px;
+  letter-spacing: -0.04em;
+}
+
+.box-model > div:first-child > p:last-child {
+  color: #69758e;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.preview {
+  max-width: 620px;
+  margin: 0 auto;
+  padding: 18px;
+  border: 1px solid #e8edf6;
+  border-radius: 15px;
+  background: #f8faff;
+}
+
+.preview-heading {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  color: #7a859a;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.preview-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #58c39b;
+  box-shadow: 0 0 0 3px #dff6ed;
+}
+
+.button-panel {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0;
+  justify-content: center;
+  margin: 34px 0;
+  padding: 24px;
+  border: 2px dashed #c9d3e7;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.button {
+  margin: 8px;
+  padding: 12px 18px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  transition: transform 150ms ease, box-shadow 150ms ease;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(41, 61, 111, 0.13);
+}
+
+.button-primary {
+  border-color: #4b68ce;
+  background: #4b68ce;
+  color: #fff;
+}
+
+.button-secondary {
+  border-color: #dce3f2;
+  background: #f2f5fc;
+  color: #40527d;
+}
+
+.button-outline {
+  border-color: #cbd5e6;
+  background: #fff;
+  color: #68748b;
+}
+
+.preview-hint {
+  margin: 0;
+  color: #8993a8;
+  font-size: 11px;
+  text-align: center;
+}
+
+.preview-hint span {
+  padding-left: 3px;
+  color: #5874ce;
+}
+
+.spec-list {
+  display: grid;
+  gap: 8px;
+  margin: 16px 0 0;
+  padding: 14px 0 0;
+  border-top: 1px solid #e8edf6;
+  color: #78849a;
+  font-size: 11px;
+  list-style: none;
+}
+
+.spec-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.spec-list strong {
+  color: #425fba;
+  font-family: Consolas, "Courier New", monospace;
+  font-weight: 600;
+}
+
+.message-cards {
+  display: grid;
+  max-width: 900px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 16px;
+  margin: 24px auto 0;
+}
+
+.message-card {
+  min-width: 0;
+  margin: 0;
+  padding: 20px;
+  border: 1px solid #d5dbea;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.message-card h2 {
+  margin: 0 0 9px;
+  font-family: "Manrope", sans-serif;
+  font-size: 17px;
+  letter-spacing: -0.04em;
+}
+
+.message-card > p:last-child {
+  margin: 0;
+  color: #69758e;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.box-model {
+  display: grid;
+  grid-template-columns: 0.8fr 1fr;
+  gap: 30px;
+  align-items: center;
+  margin-top: 20px;
+  padding: 27px 38px;
+}
+
+.box-model h2 {
+  margin-bottom: 7px;
+  font-size: 20px;
+}
+
+.box-model > div:first-child > p:last-child {
+  margin-bottom: 0;
+  font-size: 13px;
+}
+
+.box-diagram {
+  display: flex;
+  justify-content: center;
+}
+
+.diagram-margin,
+.diagram-border,
+.diagram-padding {
+  display: grid;
+  place-items: center;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 10px;
+}
+
+.diagram-margin {
+  width: 240px;
+  padding: 10px;
+  border: 1px dashed #d5a647;
+  border-radius: 8px;
+  background: #fff8e8;
+  color: #a7781d;
+}
+
+.diagram-border {
+  width: 100%;
+  margin-top: 7px;
+  padding: 9px;
+  border: 2px solid #e58c65;
+  border-radius: 6px;
+  background: #fff0e9;
+  color: #b96845;
+}
+
+.diagram-padding {
+  width: 100%;
+  margin-top: 7px;
+  padding: 9px;
+  border: 1px solid #78b99f;
+  border-radius: 5px;
+  background: #eaf8f1;
+  color: #398366;
+}
+
+.diagram-content {
+  display: grid;
+  width: 100%;
+  min-height: 27px;
+  margin-top: 7px;
+  place-items: center;
+  border-radius: 4px;
+  background: #cdeee0;
+  color: #286a51;
+}
+
+.page-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 22px;
+  color: #929caf;
+  font-size: 11px;
+}
+
+@media (max-width: 760px) {
+  .lesson {
+    width: min(100% - 28px, 560px);
+    padding-top: 42px;
+  }
+
+  .task-card,
+  .box-model {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 25px;
+  }
+
+  .box-model {
+    gap: 18px;
+  }
+}
+
+@media (max-width: 420px) {
+  .task-card,
+  .box-model {
+    padding: 20px;
+  }
+
+  .message-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .message-card {
+    padding: 18px;
+  }
+
+  .button-panel {
+    margin: 24px 0;
+    padding: 20px 8px;
+  }
+
+  .button {
+    margin: 5px;
+    padding: 10px 12px;
+  }
+
+  .page-footer {
+    gap: 10px;
+    font-size: 10px;
+  }
+}

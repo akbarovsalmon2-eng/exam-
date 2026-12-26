@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Box model namunasi</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="lesson">
+    <header class="page-header">
+      <p class="eyebrow">HTML + CSS</p>
+      <h1>Box model namunasi</h1>
+      <p class="intro">
+        Quti, tugmalar va elementlar orasidagi masofa
+      </p>
+    </header>
+
+    <section class="task-card" aria-label="Tugmalar paneli namunasi">
+      <div class="preview" aria-label="Tugmalar paneli namunasi">
+        <div class="preview-heading">
+          <span class="preview-dot" aria-hidden="true"></span>
+          <span>Tugmalar paneli</span>
+        </div>
+        <div class="button-panel">
+          <button class="button button-primary" type="button">Boshlash</button>
+          <button class="button button-secondary" type="button">
+            Batafsil
+          </button>
+          <button class="button button-outline" type="button">
+            Bekor qilish
+          </button>
+        </div>
+        <p class="preview-hint">
+          Har tugma orasida 16px masofa
+          <span aria-hidden="true">↗</span>
+        </p>
+        <ul class="spec-list" aria-label="Namuna o‘lchamlari">
+          <li><span>Tashqi quti padding</span><strong>24px</strong></li>
+          <li><span>Quti border</span><strong>2px</strong></li>
+          <li><span>Tugma padding</span><strong>12px 18px</strong></li>
+          <li><span>Tugma margin</span><strong>8px</strong></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="message-cards" aria-label="Matnli card namunalari">
+      <article class="message-card">
+        <h2>Har kuni bir qadam</h2>
+        <p>
+          Yangi bilimlarni oz-ozdan o‘rganing va muntazam mashq qiling.
+        </p>
+      </article>
+      <article class="message-card">
+        <h2>Bilimni mustahkamlang</h2>
+        <p>
+          O‘rganganlaringizni kichik vazifalarda sinab ko‘ring.
+        </p>
+      </article>
+      <article class="message-card">
+        <h2>Xatodan o‘rganing</h2>
+        <p>
+          Har bir urinish yangi tajriba va yaxshiroq natija beradi.
+        </p>
+      </article>
+    </section>
+
+    <section class="box-model" aria-labelledby="box-model-title">
+      <div>
+        <p class="step-label">ESLAB QOLING</p>
+        <h2 id="box-model-title">Box model qismlari</h2>
+        <p>
+          Element o‘lchamiga kontent, <code>padding</code>,
+          <code>border</code> va tashqi <code>margin</code> ta’sir qiladi.
+        </p>
+      </div>
+      <div class="box-diagram" aria-label="Margin, border, padding va content diagrammasi">
+        <div class="diagram-margin">
+          <span>margin</span>
+          <div class="diagram-border">
+            <span>border</span>
+            <div class="diagram-padding">
+              <span>padding</span>
+              <div class="diagram-content">content</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="page-footer">
+      <span>Quti · tugmalar · masofa</span>
+      <span>HTML · CSS · Box model</span>
+    </footer>
+  </main>
+</body>
+
+</html>
